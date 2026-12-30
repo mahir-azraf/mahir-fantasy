@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Azraf Hossain Mahir — IT Support, Digital Marketing, SEO, WordPress and Data Entry Specialist.">
+  <meta name="theme-color" content="#0b1020">
+  <title>Azraf Hossain Mahir | IT Support • Digital Marketing • SEO</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { bangla: ['Hind Siliguri', 'sans-serif'] },
+          colors: { brand: '#3a86ff' }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+  <style>
+    html.js-ready .reveal { opacity:0; transform:translateY(28px); }
+    html.js-ready .reveal.show { opacity:1; transform:none; }
+    :root {
+      --brand:#3a86ff; --brand2:#6c63ff; --bg:#070b16; --panel:rgba(255,255,255,.065);
+      --border:rgba(255,255,255,.12); --text:#f4f7ff; --muted:#aeb8cc;
+    }
+    * { box-sizing:border-box; scroll-behavior:smooth; }
+    body { margin:0; font-family:'Hind Siliguri',sans-serif; color:var(--text); background:
+      radial-gradient(circle at 15% 10%, rgba(58,134,255,.16), transparent 30%),
+      radial-gradient(circle at 85% 15%, rgba(108,99,255,.12), transparent 28%),
+      var(--bg); overflow-x:hidden; }
+    body.light { --bg:#f5f8ff; --panel:rgba(255,255,255,.72); --border:rgba(17,32,64,.10); --text:#111827; --muted:#5f6b7d;
+      background:radial-gradient(circle at 15% 10%,rgba(58,134,255,.13),transparent 30%),#f5f8ff; }
+    a { color:inherit; text-decoration:none; }
+    .glass { background:var(--panel); border:1px solid var(--border); backdrop-filter:blur(18px); -webkit-backdrop-filter:blur(18px); box-shadow:0 20px 60px rgba(0,0,0,.18); }
+    .grid-bg { background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px); background-size:46px 46px; }
+    .light .grid-bg { background-image:linear-gradient(rgba(17,24,39,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(17,24,39,.035) 1px,transparent 1px); }
+    .gradient-text { background:linear-gradient(90deg,#fff,#75a9ff,#9b8cff); -webkit-background-clip:text; background-clip:text; color:transparent; }
+    .light .gradient-text { background:linear-gradient(90deg,#111827,#3a86ff,#6657e8); -webkit-background-clip:text; background-clip:text; }
+    .gradient-btn { background:linear-gradient(135deg,#3a86ff,#6c63ff); box-shadow:0 12px 30px rgba(58,134,255,.25); transition:.3s; }
+    .gradient-btn:hover { transform:translateY(-3px); box-shadow:0 18px 40px rgba(58,134,255,.35); }
+    .nav-link { position:relative; color:var(--muted); transition:.25s; }
+    .nav-link:hover,.nav-link.active { color:var(--text); }
+    .nav-link:after { content:''; position:absolute; left:0; bottom:-8px; width:0; height:2px; border-radius:20px; background:var(--brand); transition:.25s; }
+    .nav-link:hover:after,.nav-link.active:after { width:100%; }
+    .orb { position:absolute; border-radius:50%; filter:blur(4px); animation:float 7s ease-in-out infinite; pointer-events:none; }
+    @keyframes float { 0%,100%{transform:translate3d(0,0,0)} 50%{transform:translate3d(0,-24px,0)} }
+    .hero-photo { animation:photoFloat 6s ease-in-out infinite; }
+    @keyframes photoFloat { 0%,100%{transform:translateY(0) rotate(1deg)} 50%{transform:translateY(-12px) rotate(-1deg)} }
+    .reveal { transition:opacity .75s ease,transform .75s ease; }
+    .delay-1{transition-delay:.1s}.delay-2{transition-delay:.2s}.delay-3{transition-delay:.3s}.delay-4{transition-delay:.4s}
+    .skill-card,.project-card,.service-card { transition:transform .35s, border-color .35s, box-shadow .35s; }
+    .skill-card:hover,.project-card:hover,.service-card:hover { transform:translateY(-7px); border-color:rgba(58,134,255,.5); box-shadow:0 24px 70px rgba(58,134,255,.12); }
+    .project-shot { height:230px; overflow:hidden; position:relative; }
+    .project-shot img { width:100%; height:100%; object-fit:cover; object-position:top; transition:transform 1.8s cubic-bezier(.2,.7,.2,1); }
+    .project-card:hover .project-shot img { transform:translateY(calc(-100% + 230px)); }
+    .typing-cursor { border-right:2px solid var(--brand); padding-right:5px; }
+    .blob { animation:blob 14s ease-in-out infinite; }
+    @keyframes blob { 0%,100%{border-radius:40% 60% 65% 35%/50% 35% 65% 50%} 50%{border-radius:70% 30% 35% 65%/40% 60% 40% 60%} }
+    .backtop { opacity:0; pointer-events:none; transition:.25s; }
+    .backtop.show { opacity:1; pointer-events:auto; }
+    input,textarea { color:var(--text)!important; }
+    .light input,.light textarea { background:rgba(255,255,255,.8)!important; }
+    .toast { transform:translateY(120px); opacity:0; transition:.35s; }
+    .toast.show { transform:none; opacity:1; }
+    .mobile-menu { max-height:0; overflow:hidden; transition:max-height .35s ease; }
+    .mobile-menu.open { max-height:420px; }
+  </style>
+</head>
+
+<body>
+  <script>document.documentElement.classList.add("js-ready");</script>
+  <div class="fixed inset-0 -z-10 grid-bg opacity-70"></div>
+  <div class="orb w-72 h-72 bg-blue-500/10 -top-20 -left-20"></div>
+  <div class="orb w-64 h-64 bg-violet-500/10 top-1/3 -right-20" style="animation-delay:-2s"></div>
+
+  <header class="fixed top-0 left-0 right-0 z-50 px-4 pt-4">
+    <nav class="max-w-6xl mx-auto glass rounded-2xl px-5 py-3">
+      <div class="flex items-center justify-between">
+        <a href="#home" class="font-bold text-xl tracking-tight"><span class="text-blue-400">A</span>zraf<span class="text-blue-400">.</span></a>
+        <div id="desktopNav" class="hidden md:flex items-center gap-7 text-sm"></div>
+        <div class="flex items-center gap-2">
+          <button id="themeBtn" class="w-10 h-10 rounded-xl glass grid place-items-center" aria-label="Toggle theme"><i class="fa-solid fa-sun"></i></button>
+          <button id="menuBtn" class="md:hidden w-10 h-10 rounded-xl glass grid place-items-center" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+        </div>
+      </div>
+      <div id="mobileNav" class="mobile-menu md:hidden"></div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="min-h-screen pt-32 pb-16 px-5 flex items-center relative overflow-hidden">
+      <div class="max-w-6xl mx-auto w-full grid lg:grid-cols-[1.15fr_.85fr] gap-14 items-center">
+        <div class="reveal">
+          <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass text-sm text-slate-300 mb-6">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            <span id="availability"></span>
+          </div>
+          <p class="text-blue-400 font-semibold mb-3" id="eyebrow"></p>
+          <h1 class="text-5xl sm:text-6xl lg:text-7xl font-bold leading-[1.04] tracking-tight">
+            <span id="heroName"></span><br><span class="gradient-text" id="heroRole"></span>
+          </h1>
+          <p id="heroDesc" class="mt-6 text-lg text-slate-300 max-w-2xl leading-8"></p>
+          <div class="flex flex-wrap gap-3 mt-8">
+            <a href="#contact" class="gradient-btn px-6 py-3 rounded-xl font-semibold"><i class="fa-regular fa-paper-plane mr-2"></i>Let's Work Together</a>
+            <a href="#projects" class="glass px-6 py-3 rounded-xl font-semibold hover:border-blue-400/50 transition">View My Work <i class="fa-solid fa-arrow-down ml-2 text-blue-400"></i></a>
+          </div>
+          <div id="socials" class="flex gap-3 mt-8"></div>
+        </div>
+
+        <div class="reveal delay-2 relative flex justify-center">
+          <div class="absolute w-72 h-72 sm:w-96 sm:h-96 bg-blue-500/15 blur-3xl rounded-full"></div>
+          <div class="hero-photo relative w-72 h-80 sm:w-80 sm:h-96 rounded-[2rem] p-2 glass blob">
+            <img id="profileImg" class="w-full h-full object-cover rounded-[1.6rem]" alt="Azraf Hossain Mahir">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="py-24 px-5">
+      <div class="max-w-6xl mx-auto">
+        <div class="reveal mb-10">
+          <p class="text-blue-400 font-semibold">About Me</p>
+          <h2 class="text-4xl font-bold mt-2">Technology and digital work with <span class="gradient-text">combined practical skills</span></h2>
+        </div>
+        <div class="grid lg:grid-cols-5 gap-6">
+          <div class="lg:col-span-3 glass rounded-3xl p-7 reveal">
+            <p id="aboutText" class="text-slate-300 leading-8 text-lg"></p>
+            <div class="grid sm:grid-cols-3 gap-4 mt-8" id="stats"></div>
+          </div>
+          <div class="lg:col-span-2 grid sm:grid-cols-2 lg:grid-cols-1 gap-4" id="services"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="py-24 px-5">
+      <div class="max-w-6xl mx-auto">
+        <div class="reveal text-center mb-12">
+          <p class="text-blue-400 font-semibold">Skills</p>
+          <h2 class="text-4xl font-bold mt-2">Capabilities I bring to <span class="gradient-text">every project</span></h2>
+        </div>
+        <div id="skillsGrid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4"></div>
+      </div>
+    </section>
+
+    <section id="experience" class="py-24 px-5">
+      <div class="max-w-6xl mx-auto">
+        <div class="reveal mb-10">
+          <p class="text-blue-400 font-semibold">Experience</p>
+          <h2 class="text-4xl font-bold mt-2">My <span class="gradient-text">Professional Journey</span></h2>
+        </div>
+        <div id="experienceList" class="space-y-4"></div>
+      </div>
+    </section>
+
+    <section id="projects" class="py-24 px-5">
+      <div class="max-w-6xl mx-auto">
+        <div class="reveal mb-10">
+          <p class="text-blue-400 font-semibold">Portfolio</p>
+          <h2 class="text-4xl font-bold mt-2">Selected <span class="gradient-text">Projects</span></h2>
+        </div>
+        <div id="projectsGrid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      </div>
+    </section>
+
+    <section id="contact" class="py-24 px-5">
+      <div class="max-w-6xl mx-auto grid lg:grid-cols-2 gap-7">
+        <div class="reveal">
+          <p class="text-blue-400 font-semibold">Contact</p>
+          <h2 class="text-4xl font-bold mt-2">Let’s discuss your <span class="gradient-text">next project</span></h2>
+          <p class="text-slate-300 mt-5 leading-8">Need IT Support, WordPress, SEO, Digital Marketing, or Data Entry? Tell me about your requirements and I’ll get back to you as soon as possible.</p>
+          <div id="contactInfo" class="space-y-3 mt-8"></div>
+        </div>
+
+        <form id="contactForm" class="glass rounded-3xl p-6 sm:p-8 reveal delay-1">
+          <div class="grid sm:grid-cols-2 gap-4">
+            <label class="block"><span class="text-sm text-slate-400">Name</span><input name="name" required class="mt-2 w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 outline-none focus:border-blue-400" placeholder="Your name"></label>
+            <label class="block"><span class="text-sm text-slate-400">Phone</span><input name="phone" class="mt-2 w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 outline-none focus:border-blue-400" placeholder="+880..."></label>
+          </div>
+          <label class="block mt-4"><span class="text-sm text-slate-400">Email</span><input name="email" type="email" required class="mt-2 w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 outline-none focus:border-blue-400" placeholder="you@example.com"></label>
+          <label class="block mt-4"><span class="text-sm text-slate-400">Message</span><textarea name="message" required rows="5" class="mt-2 w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 outline-none focus:border-blue-400 resize-none" placeholder="Tell me about your project, goals, and requirements..."></textarea></label>
+          <button class="gradient-btn w-full mt-5 py-3.5 rounded-xl font-bold" type="submit"><i class="fa-regular fa-paper-plane mr-2"></i>Send Message</button>
+          <p id="formStatus" class="text-sm text-center mt-3 text-slate-400"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="px-5 pb-24">
+      <div class="max-w-6xl mx-auto">
+        <div class="glass rounded-3xl overflow-hidden reveal">
+          <div class="p-5 border-b border-white/10 flex items-center justify-between">
+            <div><p class="font-semibold">My Location</p><p class="text-sm text-slate-400">Gazipur, Bangladesh</p></div>
+            <i class="fa-solid fa-location-dot text-blue-400"></i>
+          </div>
+          <iframe id="mapFrame" class="w-full h-80 grayscale-[.35] opacity-90" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-white/10 px-5 py-8">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row gap-3 justify-between text-sm text-slate-400">
+      <p>© <span id="year"></span> <span id="footerName"></span> — All rights reserved.</p>
+      <p>Designed as a modern personal brand portfolio</p>
+    </div>
+  </footer>
+
+  <button id="backTop" class="backtop fixed right-5 bottom-5 w-12 h-12 rounded-full gradient-btn z-40" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+  <div id="toast" class="toast fixed left-1/2 bottom-6 -translate-x-1/2 glass px-5 py-3 rounded-xl z-50 text-sm"></div>
+
+<script>
+/* =========================================================
+   Change only the CONFIG object to customize the website.
+   ========================================================= */
+const CONFIG = {
+  name: "Azraf Hossain Mahir",
+  profileImage: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjEjoJ5blQn3VuJ6kXJXjYbNa7pKahLbyIjKl1v2wC5f1bYr6l184jvTr1od4Qr9ALGZ2W5IliSFHvl1spjjqOS9C53aeegv2sMeuQyo8X2Y8bgj2Tc91udgolnZG4IT7Gg1SUmNMuJSiMr0PMmme5nlkWoDE3C8hCZwwpcdat9dl5Dhi-HY9_BAyvDSaA7/w300-h400/45813ff2-7f76-4469-af91-308ea435229d.jpg",
+  roles: ["IT Support Specialist", "Digital Marketing Specialist", "SEO Specialist", "WordPress Specialist"],
+  phone: "+8801325330552",
+  email: "slakemahir@gmail.com",
+  location: "1773- Madina Tower, Gazipur, Board Bazar-1704",
+  availability: "Available for new projects",
+  heroDescription: "I provide practical solutions across IT Support, WordPress, Digital Marketing, SEO, and Data Entry—combining technical problem-solving with digital skills.",
+  about: "I am a CSE graduate and versatile tech and digital professional focused on IT Support, Windows and network troubleshooting, WordPress, SEO, Digital Marketing, and Data Entry. My goal is to deliver reliable, efficient, and user-friendly solutions that help individuals and businesses work more effectively online.",
+  socials: [
+    {name:"Facebook", icon:"fa-brands fa-facebook-f", url:"https://www.facebook.com/Mahirazraf345"},
+    {name:"LinkedIn", icon:"fa-brands fa-linkedin-in", url:"https://www.linkedin.com/in/azraf-hossain-mahir-8bb4b3404/"},
+    {name:"GitHub", icon:"fa-brands fa-github", url:"https://github.com/"},
+    {name:"Instagram", icon:"fa-brands fa-instagram", url:"https://www.instagram.com/mahirazraf345/"}
+  ],
+  stats: [
+    {value:"CSE", label:"Academic Background"},
+    {value:"1 Year", label:"Software Support Executive"},
+    {value:"2026", label:"Digital Focus"}
+  ],
+  services: [
+    {icon:"fa-solid fa-headset", title:"IT Support", text:"Desktop, Windows, networking, software troubleshooting, and day-to-day technical support."},
+    {icon:"fa-brands fa-wordpress", title:"WordPress", text:"WordPress setup, content updates, basic customization, and website support."},
+    {icon:"fa-solid fa-chart-line", title:"SEO & Digital Marketing", text:"Keyword research, on-page SEO, content support, and digital marketing assistance."},
+    {icon:"fa-solid fa-table-list", title:"Data Entry", text:"Accurate data entry, web research, spreadsheet management, and organized data handling."}
+  ],
+  skills: [
+    {icon:"fa-solid fa-computer", title:"IT Support", level:"Windows • Hardware • Software"},
+    {icon:"fa-solid fa-network-wired", title:"Networking", level:"TCP/IP • DNS • DHCP • Wi‑Fi"},
+    {icon:"fa-brands fa-wordpress", title:"WordPress", level:"Setup • Content • Support"},
+    {icon:"fa-solid fa-magnifying-glass-chart", title:"SEO", level:"Basic • Keyword Research"},
+    {icon:"fa-solid fa-bullhorn", title:"Digital Marketing", level:"Campaign • Content • Basic Ads"},
+    {icon:"fa-solid fa-keyboard", title:"Data Entry", level:"Web Research • Excel"},
+    {icon:"fa-brands fa-microsoft", title:"Microsoft 365", level:"Office • Email • Support"},
+    {icon:"fa-solid fa-shield-halved", title:"Cybersecurity", level:"Basic Security • Backup"}
+  ],
+  experience: [
+    {date:"1 Year", title:"Software Support Executive", company:"Solution 360", text:"Provided customer support for POS software, assisted users with software setup and configuration, troubleshot technical issues, guided customers through system features, coordinated reported bugs and feature requests with the development team, and followed up to ensure customer issues were addressed."},
+    {date:"University", title:"Event Management & Volunteering", company:"Uttara University", text:"Participated in event management and volunteering activities, including Binary Fest and other university programs."},
+    {date:"Current", title:"IT • SEO • Digital Skills", company:"Personal Projects", text:"Working on WordPress, SEO, digital marketing, IT support, and portfolio projects while continuously developing practical skills."}
+  ],
+  projects: [
+    {title:"SEO Portfolio Website", tag:"SEO • WordPress", image:"https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=85", live:"#", details:"#"},
+    {title:"Digital Marketing Landing Page", tag:"Marketing • UI/UX", image:"https://images.unsplash.com/photo-1557838923-2985c318be48?auto=format&fit=crop&w=1200&q=85", live:"#", details:"#"},
+    {title:"IT Support Service Concept", tag:"IT • Support", image:"https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=85", live:"#", details:"#"}
+  ],
+  googleScriptUrl: "https://script.google.com/macros/s/AKfycbx5cLk2GkfcCAOWJ0Yx4WEfo6_3X4Xr-lXoKUx7QmmGicm6U8r-8mZPnJhpR56zmZd5Uw/exec", // Add your Google Apps Script Web App URL.
+  telegramBotProxyUrl: "", // Use a secure server-side / Apps Script proxy URL; never expose the bot token in the browser.
+  mapQuery: "Madina Tower, Board Bazar, Gazipur, Bangladesh"
+};
+
+/* ---------- Render ---------- */
+const $ = s => document.querySelector(s);
+window.addEventListener('error', e => console.error('Portfolio error:', e.error || e.message));
+$("#profileImg").src = CONFIG.profileImage;
+$("#heroName").textContent = CONFIG.name;
+$("#footerName").textContent = CONFIG.name;
+$("#availability").textContent = CONFIG.availability;
+$("#heroDesc").textContent = CONFIG.heroDescription;
+$("#aboutText").textContent = CONFIG.about;
+$("#year").textContent = new Date().getFullYear();
+$("#mapFrame").src = "https://www.google.com/maps?q" + encodeURIComponent(CONFIG.mapQuery) + "&output=embed";
+
+const navItems = [["home","Home"],["about","About"],["skills","Skills"],["experience","Experience"],["projects","Projects"],["contact","Contact"]];
+$("#desktopNav").innerHTML = navItems.map(x=>`<a class="nav-link" href="#${x[0]}">${x[1]}</a>`).join("");
+$("#mobileNav").innerHTML = navItems.map(x=>`<a class="block py-3 border-t border-white/10 nav-link" href="#${x[0]}">${x[1]}</a>`).join("");
+
+$("#socials").innerHTML = CONFIG.socials.map(s=>`<a href="${s.url}" target="_blank" rel="noopener" aria-label="${s.name}" class="w-11 h-11 rounded-xl glass grid place-items-center hover:text-blue-400 hover:-translate-y-1 transition"><i class="${s.icon}"></i></a>`).join("");
+
+$("#stats").innerHTML = CONFIG.stats.map(s=>`<div class="glass rounded-2xl p-4"><div class="text-2xl font-bold">${s.value}</div><div class="text-sm text-slate-400 mt-1">${s.label}</div></div>`).join("");
+$("#services").innerHTML = CONFIG.services.map(s=>`<div class="service-card glass rounded-2xl p-5"><div class="w-11 h-11 rounded-xl bg-blue-500/10 text-blue-400 grid place-items-center mb-3"><i class="${s.icon}"></i></div><h3 class="font-bold text-lg">${s.title}</h3><p class="text-sm text-slate-400 mt-1 leading-6">${s.text}</p></div>`).join("");
+$("#skillsGrid").innerHTML = CONFIG.skills.map(s=>`<div class="skill-card glass rounded-2xl p-5 reveal"><div class="w-11 h-11 rounded-xl bg-blue-500/10 text-blue-400 grid place-items-center mb-4"><i class="${s.icon}"></i></div><h3 class="font-bold">${s.title}</h3><p class="text-sm text-slate-400 mt-1">${s.level}</p></div>`).join("");
+$("#experienceList").innerHTML = CONFIG.experience.map((e,i)=>`<div class="glass rounded-2xl p-6 grid md:grid-cols-[130px_1fr] gap-5 reveal"><div class="text-blue-400 font-semibold">${e.date}</div><div><h3 class="text-xl font-bold">${e.title}</h3><p class="text-blue-300/80 text-sm mt-1">${e.company}</p><p class="text-slate-400 leading-7 mt-2">${e.text}</p></div></div>`).join("");
+$("#projectsGrid").innerHTML = CONFIG.projects.map(p=>`<article class="project-card glass rounded-3xl overflow-hidden reveal"><div class="project-shot"><img src="${p.image}" alt="${p.title}" loading="lazy"><div class="absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-black/75 to-transparent"><span class="text-xs text-blue-200">${p.tag}</span></div></div><div class="p-5"><h3 class="text-xl font-bold">${p.title}</h3><div class="flex gap-2 mt-4"><a href="${p.live}" target="_blank" class="gradient-btn px-4 py-2 rounded-lg text-sm font-semibold">Live Preview</a><a href="${p.details}" target="_blank" class="glass px-4 py-2 rounded-lg text-sm font-semibold">Details</a></div></div></article>`).join("");
+$("#contactInfo").innerHTML = [
+  ["fa-solid fa-phone",CONFIG.phone,`tel:${CONFIG.phone}`],
+  ["fa-regular fa-envelope",CONFIG.email,`mailto:${CONFIG.email}`],
+  ["fa-solid fa-location-dot",CONFIG.location,"#"]
+].map(c=>`<a href="${c[2]}" class="glass rounded-2xl p-4 flex items-center gap-4 hover:border-blue-400/50 transition"><span class="w-11 h-11 rounded-xl bg-blue-500/10 text-blue-400 grid place-items-center"><i class="${c[0]}"></i></span><span class="text-slate-300 text-sm">${c[1]}</span></a>`).join("");
+
+/* ---------- Typing / rotating role ---------- */
+let roleIndex=0, charIndex=0, deleting=false;
+function typeRole(){
+  const word=CONFIG.roles[roleIndex];
+  $("#heroRole").textContent=word.slice(0,charIndex);
+  if(!deleting && charIndex<word.length){ charIndex++; setTimeout(typeRole,80); }
+  else if(!deleting){ deleting=true; setTimeout(typeRole,1200); }
+  else if(charIndex>0){ charIndex--; setTimeout(typeRole,45); }
+  else { deleting=false; roleIndex=(roleIndex+1)%CONFIG.roles.length; setTimeout(typeRole,250); }
+}
+typeRole();
+
+/* ---------- Theme ---------- */
+const savedTheme=localStorage.getItem("portfolio-theme");
+if(savedTheme==="light") document.body.classList.add("light");
+function updateThemeIcon(){ $("#themeBtn").innerHTML=document.body.classList.contains("light")?'<i class="fa-solid fa-moon"></i>':'<i class="fa-solid fa-sun"></i>'; }
+updateThemeIcon();
+$("#themeBtn").onclick=()=>{document.body.classList.toggle("light");localStorage.setItem("portfolio-theme",document.body.classList.contains("light")?"light":"dark");updateThemeIcon();};
+
+/* ---------- Mobile menu ---------- */
+$("#menuBtn").onclick=()=>$("#mobileNav").classList.toggle("open");
+document.querySelectorAll("#mobileNav a").forEach(a=>a.onclick=()=>$("#mobileNav").classList.remove("open"));
+
+/* ---------- Reveal ---------- */
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add("show");}),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
+
+/* ---------- Active navigation ---------- */
+const sections=[...document.querySelectorAll("main section[id]")];
+const navLinks=[...document.querySelectorAll(".nav-link")];
+const sectionObserver=new IntersectionObserver(entries=>{
+  entries.forEach(entry=>{if(entry.isIntersecting){navLinks.forEach(a=>a.classList.toggle("active",a.getAttribute("href")==="#"+entry.target.id));}});
+},{rootMargin:"-35% 0px -55% 0px"});
+sections.forEach(s=>sectionObserver.observe(s));
+
+/* ---------- Back to top ---------- */
+window.addEventListener("scroll",()=>$("#backTop").classList.toggle("show",scrollY>600));
+$("#backTop").onclick=()=>scrollTo({top:0,behavior:"smooth"});
+
+/* ---------- Contact form ----------
+   Google Apps Script endpoint can receive the same fields:
+   name, phone, email, message.
+   Your Apps Script can append them to Google Sheets and send
+   Telegram through UrlFetchApp. Do NOT expose Telegram bot token here.
+*/
+$("#contactForm").addEventListener("submit",async e=>{
+  e.preventDefault();
+  const status=$("#formStatus"), btn=e.submitter;
+  const data=Object.fromEntries(new FormData(e.target).entries());
+  if(!CONFIG.googleScriptUrl && !CONFIG.telegramBotProxyUrl){
+    status.textContent="The form is ready. Add your API URL in CONFIG to send submissions to Google Sheets and Telegram.";
+    showToast("API URL has not been configured yet.");
+    return;
+  }
+  btn.disabled=true; btn.style.opacity=.65; status.textContent="Sending...";
+  try{
+    const targets=[CONFIG.googleScriptUrl,CONFIG.telegramBotProxyUrl].filter(Boolean);
+    await Promise.all(targets.map(url=>fetch(url,{method:"POST",mode:"no-cors",headers:{"Content-Type":"application/json"},body:JSON.stringify(data)})));
+    status.textContent="Thank you! Your message has been sent successfully.";
+    e.target.reset(); showToast("Message sent successfully");
+  }catch(err){ status.textContent="Sorry, the message could not be sent right now."; showToast("There was a problem sending the form."); }
+  finally{btn.disabled=false;btn.style.opacity=1;}
+});
+function showToast(msg){const t=$("#toast");t.textContent=msg;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),3000);}
+</script>
+<noscript><div style="position:fixed;inset:auto 16px 16px 16px;z-index:9999;background:#fff;color:#111;padding:14px 16px;border-radius:14px;font-family:sans-serif">Please enable JavaScript to use the interactive features of this portfolio.</div></noscript>
+</body>
+</html>
